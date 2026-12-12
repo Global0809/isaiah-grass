@@ -1,0 +1,16 @@
+{
+  "name": "Isaiah Grass · Enter the Unexpected",
+  "short_name": "Isaiah Grass",
+  "lang": "en",
+  "start_url": "/isaiah-grass/",
+  "display": "standalone",
+  "background_color": "#010101",
+  "theme_color": "#010101",
+  "icons": [
+    {
+      "src": "/isaiah-grass/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

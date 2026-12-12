@@ -1,0 +1,204 @@
+{
+  "artist": "Isaiah Grass",
+  "title": "Enter the Unexpected",
+  "description": "A 3D website concept for Chicago singer-songwriter Isaiah Grass. Step inside for music, gallery and the latest official video.",
+  "origin": "https://global0809.github.io/isaiah-grass",
+  "location": "Chicago, Illinois",
+  "bio": [
+    "Isaiah Grass is a Chicago-based singer-songwriter working across pop, rock and dance. He began singing in a South Carolina church choir and later performed at House of Blues Chicago and Taste of Chicago.",
+    "His recordings span the debut album Expect the Unexpected, the remix album Dance in Love and a collaboration with Klubjumpers on Comin For Ya. He also hosts The Isaiah Grass Show, featuring interviews and new music."
+  ],
+  "links": {
+    "website": "https://isaiahgrassmusic.com/",
+    "legacyWebsite": "https://isaiahgrass.com/main.html",
+    "instagram": "https://www.instagram.com/isaiahgmusic/",
+    "facebook": "https://www.facebook.com/IsaiahGrass",
+    "x": "https://x.com/IsaiahGmusic",
+    "apple": "https://music.apple.com/us/artist/isaiah-grass/414122947",
+    "spotify": "https://open.spotify.com/artist/7Jwb6J59CDYkV3rniocCBS",
+    "youtube": "https://www.youtube.com/channel/UCPriqAkP2_1eSL74aZwoOKw",
+    "jango": "https://www.jango.com/browse_music/genre/Recommended",
+    "store": "https://shop.isaiahgrass.com/12-12-12-DEBUT-ALBUM-ISAIAH-GRASS-1116-DA-CD.htm",
+    "show": "https://igmptv.com/interviews",
+    "booking": "mailto:k.jerichbrunn@att.net",
+    "press": "mailto:media@igmptv.com"
+  },
+  "releases": [
+    {
+      "slug": "comin-for-ya-remix",
+      "title": "Comin For Ya",
+      "edition": "Klubjumpers Remix",
+      "type": "Remix Single",
+      "date": "2026-08-20",
+      "image": "comin-for-ya-remix.webp",
+      "description": "Isaiah joins Klubjumpers for an electronic rework of his rock single.",
+      "url": "https://distrokid.com/hyperfollow/isaiahgrass/comin-for-ya-klubjumpers-remix",
+      "spotify": "56xVxUNGrK3e103xZBU6hY"
+    },
+    {
+      "slug": "wherever-you-are-remix",
+      "title": "Wherever You Are",
+      "edition": "KlubJumpers Remix",
+      "type": "Remix Single",
+      "date": "2025-02-20",
+      "image": "wherever-you-are-klubjumpers.webp",
+      "url": "https://open.spotify.com/track/4EG4RFRtPfjtlGDLbyxtOZ",
+      "spotify": "4EG4RFRtPfjtlGDLbyxtOZ"
+    },
+    {
+      "slug": "comin-for-ya",
+      "title": "Comin For Ya",
+      "edition": "Rock Version",
+      "type": "Single",
+      "date": "2023-09-15",
+      "image": "comin-for-ya-rock.webp",
+      "url": "https://music.apple.com/us/album/comin-for-ya-rock-version-single/1714355442",
+      "spotify": "4nQr7HM5iKQQs94eJPzzzr"
+    },
+    {
+      "slug": "i-need-you",
+      "title": "I Need You",
+      "type": "Single",
+      "date": "2022-05-10",
+      "image": "i-need-you.webp",
+      "url": "https://music.apple.com/us/album/i-need-you-single/1617431429",
+      "spotify": "7fhxZi7QTOdvu9NMZll9xu"
+    },
+    {
+      "slug": "dance-in-love",
+      "title": "Dance in Love",
+      "type": "Remix Album",
+      "date": "2021-02-12",
+      "image": "dance-in-love.webp",
+      "url": "https://music.apple.com/us/album/dance-in-love-remix-album/1548243514",
+      "spotify": "4Eu3eDoEN6T0YwXybhKJhw",
+      "spotifyTitle": "Wherever You Are",
+      "spotifyEdition": "DJ K Remix"
+    },
+    {
+      "slug": "expect-the-unexpected",
+      "title": "Expect the Unexpected",
+      "type": "Debut Album",
+      "date": "2013-01-01",
+      "image": "expect-the-unexpected.webp",
+      "url": "https://music.apple.com/us/album/expect-the-unexpected/590966781",
+      "spotify": "0ywnisQjqb72jiOkOTPmEh"
+    }
+  ],
+  "collections": [
+    {
+      "slug": "comin-for-ya-remix",
+      "title": "Comin For Ya",
+      "date": "2026-09-16",
+      "subtitle": "Klubjumpers Remix · Official music video",
+      "video": "e_zZu-Y7cIM",
+      "release": "comin-for-ya-remix",
+      "photos": [
+        {
+          "file": "isaiah-video-floating-crts.webp",
+          "alt": "Floating television screens in the Comin For Ya music video"
+        },
+        {
+          "file": "isaiah-video-neon-stage.webp",
+          "alt": "Neon stage scene from the Comin For Ya music video"
+        },
+        {
+          "file": "comin-for-ya-remix.webp",
+          "alt": "Comin For Ya (Klubjumpers Remix) cover artwork"
+        },
+        {
+          "file": "isaiah-press-performing-2026.webp",
+          "alt": "Isaiah Grass performing with his band under red stage lights"
+        },
+        {
+          "file": "isaiah-press-portrait.webp",
+          "alt": "Promotional portrait of Isaiah Grass"
+        }
+      ]
+    },
+    {
+      "slug": "on-stage",
+      "title": "On Stage",
+      "date": "2025-12-31",
+      "subtitle": "Performance archive",
+      "photos": [
+        {
+          "file": "isaiah-live-bitter-jester.webp",
+          "alt": "Isaiah Grass singing in front of a live crowd"
+        },
+        {
+          "file": "isaiah-zero-gravity.webp",
+          "alt": "Isaiah Grass on stage at Zero Gravity"
+        },
+        {
+          "file": "isaiah-hard-rock-cafe.webp",
+          "alt": "Isaiah Grass performing at Hard Rock Cafe"
+        },
+        {
+          "file": "isaiah-the-forge.webp",
+          "alt": "Isaiah Grass performing at The Forge"
+        },
+        {
+          "file": "isaiah-omg-music-fest.webp",
+          "alt": "Isaiah Grass at OMG Music Fest"
+        },
+        {
+          "file": "isaiah-times-square-poster.webp",
+          "alt": "Isaiah Grass Times Square New Year’s Eve 2025 performance flyer"
+        }
+      ]
+    },
+    {
+      "slug": "i-need-you",
+      "title": "I Need You",
+      "date": "2022-05-10",
+      "subtitle": "Official music video",
+      "video": "8U5SY_H-UqA",
+      "release": "i-need-you",
+      "photos": [
+        {
+          "file": "i-need-you.webp",
+          "alt": "I Need You cover artwork"
+        }
+      ]
+    },
+    {
+      "slug": "dance-in-love",
+      "title": "Dance in Love",
+      "date": "2021-02-12",
+      "subtitle": "Remix album",
+      "release": "dance-in-love",
+      "photos": [
+        {
+          "file": "dance-in-love.webp",
+          "alt": "Dance in Love album artwork"
+        },
+        {
+          "file": "more-than-friends.webp",
+          "alt": "More Than Friends single artwork"
+        },
+        {
+          "file": "wherever-you-are.webp",
+          "alt": "Wherever You Are single artwork"
+        }
+      ]
+    },
+    {
+      "slug": "expect-the-unexpected",
+      "title": "Expect the Unexpected",
+      "date": "2013-01-01",
+      "subtitle": "Debut album · 14 tracks",
+      "release": "expect-the-unexpected",
+      "photos": [
+        {
+          "file": "expect-the-unexpected.webp",
+          "alt": "Isaiah Grass on the cover of his debut album Expect the Unexpected"
+        },
+        {
+          "file": "a-girl-like-you.webp",
+          "alt": "A Girl Like You cover artwork"
+        }
+      ]
+    }
+  ]
+}

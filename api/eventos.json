@@ -1,0 +1,89 @@
+{
+  "fuente": "local",
+  "eventos": [
+    {
+      "id": "comin-for-ya-remix",
+      "nombre": "Comin For Ya · Klubjumpers Remix",
+      "fecha": "2026",
+      "fechaLarga": "August 20, 2026",
+      "hora": "",
+      "diaSemana": "REMIX SINGLE",
+      "descripcion": [
+        "Isaiah joins Klubjumpers for an electronic rework of his rock single."
+      ],
+      "imagen": "/isaiah-grass/assets/posters/comin-for-ya-remix.webp",
+      "imagenPagina": "/isaiah-grass/assets/artist/comin-for-ya-remix.webp",
+      "url": "https://distrokid.com/hyperfollow/isaiahgrass/comin-for-ya-klubjumpers-remix"
+    },
+    {
+      "id": "wherever-you-are-remix",
+      "nombre": "Wherever You Are · KlubJumpers Remix",
+      "fecha": "2025",
+      "fechaLarga": "February 20, 2025",
+      "hora": "",
+      "diaSemana": "REMIX SINGLE",
+      "descripcion": [
+        "Isaiah Grass"
+      ],
+      "imagen": "/isaiah-grass/assets/posters/wherever-you-are-remix.webp",
+      "imagenPagina": "/isaiah-grass/assets/artist/wherever-you-are-klubjumpers.webp",
+      "url": "https://open.spotify.com/track/4EG4RFRtPfjtlGDLbyxtOZ"
+    },
+    {
+      "id": "comin-for-ya",
+      "nombre": "Comin For Ya · Rock Version",
+      "fecha": "2023",
+      "fechaLarga": "September 15, 2023",
+      "hora": "",
+      "diaSemana": "SINGLE",
+      "descripcion": [
+        "Isaiah Grass"
+      ],
+      "imagen": "/isaiah-grass/assets/posters/comin-for-ya.webp",
+      "imagenPagina": "/isaiah-grass/assets/artist/comin-for-ya-rock.webp",
+      "url": "https://music.apple.com/us/album/comin-for-ya-rock-version-single/1714355442"
+    },
+    {
+      "id": "i-need-you",
+      "nombre": "I Need You",
+      "fecha": "2022",
+      "fechaLarga": "May 10, 2022",
+      "hora": "",
+      "diaSemana": "SINGLE",
+      "descripcion": [
+        "Isaiah Grass"
+      ],
+      "imagen": "/isaiah-grass/assets/posters/i-need-you.webp",
+      "imagenPagina": "/isaiah-grass/assets/artist/i-need-you.webp",
+      "url": "https://music.apple.com/us/album/i-need-you-single/1617431429"
+    },
+    {
+      "id": "dance-in-love",
+      "nombre": "Dance in Love",
+      "fecha": "2021",
+      "fechaLarga": "February 12, 2021",
+      "hora": "",
+      "diaSemana": "REMIX ALBUM",
+      "descripcion": [
+        "Isaiah Grass"
+      ],
+      "imagen": "/isaiah-grass/assets/posters/dance-in-love.webp",
+      "imagenPagina": "/isaiah-grass/assets/artist/dance-in-love.webp",
+      "url": "https://music.apple.com/us/album/dance-in-love-remix-album/1548243514"
+    },
+    {
+      "id": "expect-the-unexpected",
+      "nombre": "Expect the Unexpected",
+      "fecha": "2013",
+      "fechaLarga": "January 1, 2013",
+      "hora": "",
+      "diaSemana": "DEBUT ALBUM",
+      "descripcion": [
+        "Isaiah Grass"
+      ],
+      "imagen": "/isaiah-grass/assets/posters/expect-the-unexpected.webp",
+      "imagenPagina": "/isaiah-grass/assets/artist/expect-the-unexpected.webp",
+      "url": "https://music.apple.com/us/album/expect-the-unexpected/590966781"
+    }
+  ]
+}

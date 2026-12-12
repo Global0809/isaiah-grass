@@ -1,0 +1,116 @@
+{
+  "fuente": "local",
+  "fiestas": [
+    {
+      "id": "comin-for-ya-remix",
+      "nombre": "Comin For Ya",
+      "fecha": "2026-09-16",
+      "portada": "/isaiah-grass/assets/artist/isaiah-video-floating-crts.webp",
+      "fotos": [
+        "/isaiah-grass/assets/artist/isaiah-video-floating-crts.webp",
+        "/isaiah-grass/assets/artist/isaiah-video-neon-stage.webp",
+        "/isaiah-grass/assets/artist/comin-for-ya-remix.webp",
+        "/isaiah-grass/assets/artist/isaiah-press-performing-2026.webp",
+        "/isaiah-grass/assets/artist/isaiah-press-portrait.webp"
+      ],
+      "miniaturas": [
+        "/isaiah-grass/assets/artist/isaiah-video-floating-crts.webp",
+        "/isaiah-grass/assets/artist/isaiah-video-neon-stage.webp",
+        "/isaiah-grass/assets/artist/comin-for-ya-remix.webp",
+        "/isaiah-grass/assets/artist/isaiah-press-performing-2026.webp",
+        "/isaiah-grass/assets/artist/isaiah-press-portrait.webp"
+      ],
+      "descripciones": [
+        "Floating television screens in the Comin For Ya music video",
+        "Neon stage scene from the Comin For Ya music video",
+        "Comin For Ya (Klubjumpers Remix) cover artwork",
+        "Isaiah Grass performing with his band under red stage lights",
+        "Promotional portrait of Isaiah Grass"
+      ]
+    },
+    {
+      "id": "on-stage",
+      "nombre": "On Stage",
+      "fecha": "2025-12-31",
+      "portada": "/isaiah-grass/assets/artist/isaiah-live-bitter-jester.webp",
+      "fotos": [
+        "/isaiah-grass/assets/artist/isaiah-live-bitter-jester.webp",
+        "/isaiah-grass/assets/artist/isaiah-zero-gravity.webp",
+        "/isaiah-grass/assets/artist/isaiah-hard-rock-cafe.webp",
+        "/isaiah-grass/assets/artist/isaiah-the-forge.webp",
+        "/isaiah-grass/assets/artist/isaiah-omg-music-fest.webp",
+        "/isaiah-grass/assets/artist/isaiah-times-square-poster.webp"
+      ],
+      "miniaturas": [
+        "/isaiah-grass/assets/artist/isaiah-live-bitter-jester.webp",
+        "/isaiah-grass/assets/artist/isaiah-zero-gravity.webp",
+        "/isaiah-grass/assets/artist/isaiah-hard-rock-cafe.webp",
+        "/isaiah-grass/assets/artist/isaiah-the-forge.webp",
+        "/isaiah-grass/assets/artist/isaiah-omg-music-fest.webp",
+        "/isaiah-grass/assets/artist/isaiah-times-square-poster.webp"
+      ],
+      "descripciones": [
+        "Isaiah Grass singing in front of a live crowd",
+        "Isaiah Grass on stage at Zero Gravity",
+        "Isaiah Grass performing at Hard Rock Cafe",
+        "Isaiah Grass performing at The Forge",
+        "Isaiah Grass at OMG Music Fest",
+        "Isaiah Grass Times Square New Year’s Eve 2025 performance flyer"
+      ]
+    },
+    {
+      "id": "i-need-you",
+      "nombre": "I Need You",
+      "fecha": "2022-05-10",
+      "portada": "/isaiah-grass/assets/artist/i-need-you.webp",
+      "fotos": [
+        "/isaiah-grass/assets/artist/i-need-you.webp"
+      ],
+      "miniaturas": [
+        "/isaiah-grass/assets/artist/i-need-you.webp"
+      ],
+      "descripciones": [
+        "I Need You cover artwork"
+      ]
+    },
+    {
+      "id": "dance-in-love",
+      "nombre": "Dance in Love",
+      "fecha": "2021-02-12",
+      "portada": "/isaiah-grass/assets/artist/dance-in-love.webp",
+      "fotos": [
+        "/isaiah-grass/assets/artist/dance-in-love.webp",
+        "/isaiah-grass/assets/artist/more-than-friends.webp",
+        "/isaiah-grass/assets/artist/wherever-you-are.webp"
+      ],
+      "miniaturas": [
+        "/isaiah-grass/assets/artist/dance-in-love.webp",
+        "/isaiah-grass/assets/artist/more-than-friends.webp",
+        "/isaiah-grass/assets/artist/wherever-you-are.webp"
+      ],
+      "descripciones": [
+        "Dance in Love album artwork",
+        "More Than Friends single artwork",
+        "Wherever You Are single artwork"
+      ]
+    },
+    {
+      "id": "expect-the-unexpected",
+      "nombre": "Expect the Unexpected",
+      "fecha": "2013-01-01",
+      "portada": "/isaiah-grass/assets/artist/expect-the-unexpected.webp",
+      "fotos": [
+        "/isaiah-grass/assets/artist/expect-the-unexpected.webp",
+        "/isaiah-grass/assets/artist/a-girl-like-you.webp"
+      ],
+      "miniaturas": [
+        "/isaiah-grass/assets/artist/expect-the-unexpected.webp",
+        "/isaiah-grass/assets/artist/a-girl-like-you.webp"
+      ],
+      "descripciones": [
+        "Isaiah Grass on the cover of his debut album Expect the Unexpected",
+        "A Girl Like You cover artwork"
+      ]
+    }
+  ]
+}
